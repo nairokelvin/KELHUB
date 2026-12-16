@@ -1,0 +1,13 @@
+<header class="site-header" [class.scrolled]="scrolled" [class.dark]="true">
+  <div class="container header-inner">
+    <a routerLink="/" class="brand">
+      <img [src]="site.logo" [alt]="site.name + ' logo'" class="logo">
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a *ngFor="let link of links" routerLink="{{ link.path }}" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: link.path === '/' }">
+        {{ link.label }}
+      </a>
+    </nav>
+  </div>
+</header>

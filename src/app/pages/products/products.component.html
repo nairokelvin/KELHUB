@@ -1,0 +1,46 @@
+<section class="page-hero section-dark">
+  <div class="container">
+    <h1>Products &amp; <span class="accent">Solutions</span></h1>
+    <p>Software products, technology solutions and equipment supplied and supported by KEL HUB.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar reveal">
+      <button
+        *ngFor="let cat of filterOptions"
+        class="filter-btn"
+        [class.active]="activeCategory === cat"
+        (click)="selectCategory(cat)">
+        {{ cat }}
+      </button>
+    </div>
+
+    <div class="products-grid">
+      <article *ngFor="let product of filtered" class="card product-card reveal">
+        <div class="card-icon"><i [class]="product.icon"></i></div>
+        <span class="product-category">{{ product.category }}</span>
+        <h3>{{ product.name }}</h3>
+        <p>{{ product.description }}</p>
+        <ul class="product-features">
+          <li *ngFor="let f of product.features"><i class="fa-solid fa-check"></i> {{ f }}</li>
+        </ul>
+        <div class="product-actions">
+          <a [href]="'https://wa.me/' + site.whatsapp + '?text=' + waMessage(product)" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+            <i class="fa-brands fa-whatsapp"></i> Inquire
+          </a>
+          <a routerLink="/contact" class="btn btn-outline btn-sm">Get Quote</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light">
+  <div class="container cta-inner reveal">
+    <h2>Need Something Custom?</h2>
+    <p>Don't see exactly what you need? KEL HUB builds custom software and supplies any ICT equipment.</p>
+    <a routerLink="/contact" class="btn btn-dark">Talk to Our Team</a>
+  </div>
+</section>

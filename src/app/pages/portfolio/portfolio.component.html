@@ -1,0 +1,36 @@
+<section class="page-hero section-dark">
+  <div class="container">
+    <h1>Our <span class="accent">Portfolio</span></h1>
+    <p>Completed and ongoing projects that showcase the KEL HUB difference.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar reveal">
+      <button
+        *ngFor="let cat of filterOptions"
+        class="filter-btn"
+        [class.active]="activeCategory === cat"
+        (click)="selectCategory(cat)">
+        {{ cat }}
+      </button>
+    </div>
+
+    <div class="projects-grid">
+      <app-project-card *ngFor="let project of filtered" [project]="project"></app-project-card>
+    </div>
+
+    <div class="empty-state" *ngIf="filtered.length === 0">
+      <p>No projects in this category yet. Check back soon.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="container cta-inner reveal">
+    <h2>Your Project Could Be Next</h2>
+    <p>Tell us about your ICT requirements and let's build something great together.</p>
+    <a routerLink="/contact" class="btn btn-primary">Start Your Project</a>
+  </div>
+</section>

@@ -1,0 +1,40 @@
+<section class="page-hero section-dark">
+  <div class="container">
+    <h1>Our <span class="accent">Services</span></h1>
+    <p>Comprehensive ICT services for individuals, businesses, institutions and organizations.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar reveal">
+      <button
+        *ngFor="let cat of filterOptions"
+        class="filter-btn"
+        [class.active]="activeCategory === cat"
+        (click)="selectCategory(cat)">
+        {{ cat }}
+      </button>
+    </div>
+
+    <div class="category-block" *ngFor="let group of grouped">
+      <div class="category-header reveal">
+        <h2>{{ group.category }}</h2>
+        <span class="count">{{ group.items.length }} services</span>
+      </div>
+      <div class="services-grid">
+        <app-service-card
+          *ngFor="let service of group.items"
+          [service]="service"></app-service-card>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="container cta-inner reveal">
+    <h2>Need a Custom ICT Solution?</h2>
+    <p>Tell us about your requirements and our team will recommend the right services for you.</p>
+    <a routerLink="/contact" class="btn btn-primary">Request a Quote</a>
+  </div>
+</section>

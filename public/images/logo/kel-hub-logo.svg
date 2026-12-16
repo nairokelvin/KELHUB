@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="KEL HUB logo">
+  <defs>
+    <linearGradient id="kh-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff4d5e"/>
+      <stop offset="1" stop-color="#c1121f"/>
+    </linearGradient>
+    <linearGradient id="kh-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d1d22"/>
+      <stop offset="1" stop-color="#0d0d0f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tile -->
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="url(#kh-dark)"/>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="#2c2c33" stroke-width="4"/>
+
+  <!-- Circuit accents -->
+  <g stroke="#e63946" stroke-width="10" stroke-linecap="round" opacity="0.9">
+    <path d="M96 416 H176"/>
+    <path d="M416 96 H336"/>
+    <circle cx="96" cy="416" r="12" fill="#e63946" stroke="none"/>
+    <circle cx="416" cy="96" r="12" fill="#e63946" stroke="none"/>
+  </g>
+
+  <!-- KH monogram -->
+  <g font-family="Orbitron, Arial, sans-serif" font-weight="800" text-anchor="middle">
+    <text x="256" y="330" font-size="300" fill="#ffffff" letter-spacing="-8">KH</text>
+    <rect x="120" y="352" width="272" height="14" rx="7" fill="url(#kh-red)"/>
+  </g>
+</svg>

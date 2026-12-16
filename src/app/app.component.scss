@@ -1,0 +1,9 @@
+main {
+  display: block;
+  min-height: 100vh;
+}
+
+// Offset fixed header on all pages
+:host ::ng-deep main {
+  padding-top: 0;
+}

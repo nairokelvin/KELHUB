@@ -1,0 +1,87 @@
+<section class="page-hero section-dark">
+  <div class="container">
+    <h1>About <span class="accent">Us</span></h1>
+    <p>Learn who we are, what we stand for, and why organizations trust KEL HUB.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container about-grid">
+    <div class="about-text reveal">
+      <h2>Who We <span class="accent">Are</span></h2>
+      <p>
+        KEL HUB is an Information and Communication Technology (ICT) company dedicated to providing
+        comprehensive technology services and solutions to individuals, businesses, institutions and
+        organizations.
+      </p>
+      <p>
+        From our founding, we have believed that technology should be accessible, reliable and genuinely
+        useful. Our team of experienced professionals works across software development, networking,
+        cybersecurity, cloud computing and electronic systems — giving clients a single trusted partner
+        for all their ICT needs.
+      </p>
+      <p>
+        Today, KEL HUB serves clients across multiple sectors, delivering projects that range from
+        single-computer setups to enterprise-wide digital transformations. Every engagement is backed by
+        our commitment to quality, professionalism and customer satisfaction.
+      </p>
+      <img [src]="site.logo" [alt]="site.name + ' logo'" class="about-logo">
+    </div>
+    <div class="about-side reveal">
+      <div class="side-card">
+        <i class="fa-solid fa-eye"></i>
+        <h3>Our Vision</h3>
+        <p>{{ vision }}</p>
+      </div>
+      <div class="side-card">
+        <i class="fa-solid fa-bullseye"></i>
+        <h3>Our Mission</h3>
+        <p>{{ mission }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light">
+  <div class="container">
+    <h2 class="section-title">Our Core <span class="accent">Values</span></h2>
+    <p class="section-subtitle">The principles that guide how we work with every client.</p>
+    <div class="values-grid">
+      <div *ngFor="let v of values" class="value-item reveal">
+        <div class="card-icon"><i [class]="v.icon"></i></div>
+        <h3>{{ v.title }}</h3>
+        <p>{{ v.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split-grid">
+    <div class="split-col reveal">
+      <h2>Our <span class="accent">Objectives</span></h2>
+      <ul class="check-list">
+        <li *ngFor="let obj of objectives"><i class="fa-solid fa-check"></i> {{ obj }}</li>
+      </ul>
+    </div>
+    <div class="split-col reveal">
+      <h2>Why Choose <span class="accent">KEL HUB</span></h2>
+      <ul class="check-list">
+        <li><i class="fa-solid fa-check"></i> One partner for all your ICT needs</li>
+        <li><i class="fa-solid fa-check"></i> Experienced, certified technical team</li>
+        <li><i class="fa-solid fa-check"></i> Competitive and transparent pricing</li>
+        <li><i class="fa-solid fa-check"></i> Timely project delivery</li>
+        <li><i class="fa-solid fa-check"></i> Ongoing support and maintenance</li>
+        <li><i class="fa-solid fa-check"></i> Proven track record across industries</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="container cta-inner reveal">
+    <h2>Work With Us</h2>
+    <p>Partner with KEL HUB for dependable ICT solutions that move your organization forward.</p>
+    <a routerLink="/contact" class="btn btn-primary">Contact Us Today</a>
+  </div>
+</section>

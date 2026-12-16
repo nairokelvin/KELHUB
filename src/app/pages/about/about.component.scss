@@ -1,0 +1,105 @@
+.page-hero {
+  padding: 170px 0 70px;
+  text-align: center;
+}
+
+.page-hero h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.page-hero .accent { color: var(--kh-red); }
+.page-hero p { color: var(--kh-gray-300); margin-top: 10px; font-size: 1.05rem; }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.about-text h2 { font-size: 1.9rem; margin-bottom: 20px; }
+.about-text .accent { color: var(--kh-red); }
+.about-text p { color: var(--kh-gray-600); margin-bottom: 16px; }
+
+.about-logo {
+  margin-top: 20px;
+  max-width: 220px;
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+}
+
+.about-side {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.side-card {
+  background: var(--kh-black);
+  color: var(--kh-white);
+  border-radius: 14px;
+  padding: 30px;
+  border-left: 4px solid var(--kh-red);
+}
+
+.side-card i {
+  font-size: 1.8rem;
+  color: var(--kh-red);
+  margin-bottom: 14px;
+  display: block;
+}
+
+.side-card h3 { font-size: 1.15rem; margin-bottom: 10px; }
+.side-card p { color: var(--kh-gray-300); font-size: 0.92rem; line-height: 1.7; }
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.value-item {
+  background: var(--kh-white);
+  border: 1px solid var(--kh-gray-300);
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.value-item h3 { font-size: 1.05rem; margin-bottom: 8px; }
+.value-item p { color: var(--kh-gray-600); font-size: 0.9rem; }
+
+.split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.split-col h2 { font-size: 1.7rem; margin-bottom: 22px; }
+.split-col .accent { color: var(--kh-red); }
+
+.check-list {
+  list-style: none;
+}
+
+.check-list li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 10px 0;
+  color: var(--kh-gray-800);
+  font-weight: 500;
+}
+
+.check-list i {
+  color: var(--kh-red);
+  margin-top: 5px;
+}
+
+.cta-band {
+  background: var(--kh-black);
+  text-align: center;
+}
+
+.cta-inner h2 { color: var(--kh-white); font-size: 2rem; margin-bottom: 12px; }
+.cta-inner p { color: var(--kh-gray-300); margin-bottom: 26px; }
+
+@media (max-width: 900px) {
+  .about-grid, .split-grid { grid-template-columns: 1fr; }
+}

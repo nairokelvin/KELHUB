@@ -1,0 +1,120 @@
+<section class="page-hero section-dark">
+  <div class="container">
+    <h1>Contact <span class="accent">Us</span></h1>
+    <p>We'd love to hear from you. Reach out and our team will respond promptly.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <h2>Get In <span class="accent">Touch</span></h2>
+      <p class="lead">Have a question, project or inquiry? Use any of the channels below — we typically respond within one business day.</p>
+
+      <div class="info-cards">
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h3>Our Address</h3>
+            <p>{{ site.address }}</p>
+            <a [href]="site.mapsUrl" target="_blank" rel="noopener" class="info-link">
+              <i class="fa-solid fa-map-location-dot"></i> View on Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <h3>Phone</h3>
+            <p><a [href]="'tel:' + site.phone">{{ site.phoneDisplay }}</a></p>
+            <p class="small">Mon–Fri 8:00 AM – 5:30 PM</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <h3>Email</h3>
+            <p><a [href]="'mailto:' + site.email">{{ site.email }}</a></p>
+            <p class="small">We reply within 24 hours</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <h3>Business Hours</h3>
+            <p>{{ site.hours }}</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-actions">
+        <a [href]="'https://wa.me/' + site.whatsapp" target="_blank" rel="noopener" class="btn whatsapp-btn">
+          <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+        <div class="social-row">
+          <a [href]="site.socials.facebook" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a [href]="site.socials.twitter" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+          <a [href]="site.socials.instagram" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a [href]="site.socials.linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a [href]="site.socials.youtube" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="inquiry-form-wrap reveal">
+      <form class="inquiry-form" (ngSubmit)="submit()" #contactForm="ngForm">
+        <h2>Send an <span class="accent">Inquiry</span></h2>
+        <p class="form-note">Fill in the form and we'll open WhatsApp with your message ready to send — or <a [href]="mailtoLink">email us directly</a>.</p>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input id="name" name="name" [(ngModel)]="form.name" required placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" [(ngModel)]="form.email" required placeholder="you@example.com">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" [(ngModel)]="form.phone" placeholder="+255 ...">
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" [(ngModel)]="form.subject">
+              <option value="">Select a topic</option>
+              <option>Software Development</option>
+              <option>Networking &amp; Infrastructure</option>
+              <option>Hardware &amp; Maintenance</option>
+              <option>Cybersecurity</option>
+              <option>ICT Consultancy &amp; Support</option>
+              <option>Cloud &amp; Digital Solutions</option>
+              <option>CCTV &amp; Electronic Systems</option>
+              <option>Products &amp; Equipment</option>
+              <option>General Inquiry</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" [(ngModel)]="form.message" required rows="6"
+            placeholder="Tell us about your project or requirement..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" [disabled]="!contactForm.form.valid">
+          <i class="fa-brands fa-whatsapp"></i> Send via WhatsApp
+        </button>
+        <p class="form-success" *ngIf="submitted">
+          <i class="fa-solid fa-circle-check"></i> WhatsApp should have opened with your message. If not, <a [href]="waLink" target="_blank" rel="noopener">click here to open it</a>.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>

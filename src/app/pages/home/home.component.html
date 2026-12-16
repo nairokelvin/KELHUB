@@ -1,0 +1,154 @@
+<!-- Hero -->
+<section class="hero section-dark">
+  <div class="hero-bg"></div>
+  <div class="container hero-inner">
+    <h1 class="hero-title">{{ site.name }}</h1>
+    <p class="hero-slogan">{{ site.slogan }}</p>
+    <p class="hero-desc">
+      KEL HUB is an ICT company delivering software development, networking, cybersecurity,
+      cloud solutions and electronic systems to individuals, businesses, institutions and organizations.
+    </p>
+    <div class="hero-actions">
+      <a routerLink="/services" class="btn btn-primary">Explore Our Services <i class="fa-solid fa-arrow-right"></i></a>
+      <a routerLink="/contact" class="btn btn-outline-light">Get a Free Quote</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><strong>7+</strong><span>Service Categories</span></div>
+      <div class="stat"><strong>40+</strong><span>ICT Services</span></div>
+      <div class="stat"><strong>100+</strong><span>Projects Delivered</span></div>
+      <div class="stat"><strong>24/7</strong><span>Support Available</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Intro -->
+<section class="section intro-section">
+  <div class="container intro-grid">
+    <div class="intro-text reveal">
+      <h2>Welcome to <span class="accent">KEL HUB</span></h2>
+      <p>
+        We are a full-service ICT company helping organizations harness technology to work smarter.
+        From a single computer repair to enterprise-wide digital transformation, our team brings
+        the expertise, tools and commitment to get it done right.
+      </p>
+      <p>
+        Whether you need software built, networks installed, systems secured or advice on where
+        technology can take your business next — KEL HUB is your trusted technology partner.
+      </p>
+      <a routerLink="/about" class="btn btn-dark">More About Us <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="intro-cards reveal">
+      <div class="intro-card">
+        <i class="fa-solid fa-laptop-code"></i>
+        <h3>Software &amp; Systems</h3>
+        <p>Custom web, mobile, desktop and enterprise applications built around your workflows.</p>
+      </div>
+      <div class="intro-card">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Security &amp; Protection</h3>
+        <p>Cybersecurity, CCTV, access control and data protection for total peace of mind.</p>
+      </div>
+      <div class="intro-card">
+        <i class="fa-solid fa-handshake"></i>
+        <h3>Consultancy &amp; Support</h3>
+        <p>Expert guidance, project management and responsive support at every stage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Service categories -->
+<section class="section section-dark">
+  <div class="container">
+    <h2 class="section-title">What We <span class="accent">Do</span></h2>
+    <p class="section-subtitle">Seven core service areas covering every ICT need of your organization.</p>
+    <div class="category-grid">
+      <a *ngFor="let cat of categories" routerLink="/services" class="category-card reveal">
+        <i [class]="cat.icon"></i>
+        <h3>{{ cat.name }}</h3>
+        <p>{{ cat.desc }}</p>
+        <span class="category-link">View services <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+    </div>
+    <div class="center-btn">
+      <a routerLink="/services" class="btn btn-primary">View All Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- Featured services -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Featured <span class="accent">Services</span></h2>
+    <p class="section-subtitle">A selection of our most requested ICT services.</p>
+    <div class="services-grid">
+      <app-service-card *ngFor="let service of featuredServices" [service]="service"></app-service-card>
+    </div>
+  </div>
+</section>
+
+<!-- Why choose us -->
+<section class="section section-light">
+  <div class="container">
+    <h2 class="section-title">Why Choose <span class="accent">KEL HUB</span></h2>
+    <p class="section-subtitle">The difference that makes us the right technology partner for you.</p>
+    <div class="why-grid">
+      <div *ngFor="let item of whyUs" class="why-item reveal">
+        <div class="card-icon"><i [class]="item.icon"></i></div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured projects -->
+<section class="section section-dark">
+  <div class="container">
+    <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+    <p class="section-subtitle">Recent work delivered for clients across industries.</p>
+    <div class="projects-grid">
+      <app-project-card *ngFor="let project of featuredProjects" [project]="project"></app-project-card>
+    </div>
+    <div class="center-btn">
+      <a routerLink="/portfolio" class="btn btn-outline-light">View Full Portfolio</a>
+    </div>
+  </div>
+</section>
+
+<!-- Products teaser -->
+<section class="section">
+  <div class="container products-teaser">
+    <div class="teaser-text reveal">
+      <h2>Our <span class="accent">Products &amp; Solutions</span></h2>
+      <p>
+        In addition to services, KEL HUB develops and supplies proven technology products —
+        business software, POS systems, attendance solutions, networking equipment and security systems.
+      </p>
+      <ul class="teaser-list">
+        <li><i class="fa-solid fa-check"></i> KEL ERP — Business Management Suite</li>
+        <li><i class="fa-solid fa-check"></i> KEL POS — Point of Sale System</li>
+        <li><i class="fa-solid fa-check"></i> KEL Attendance — Biometric Time System</li>
+        <li><i class="fa-solid fa-check"></i> KEL School — School Management System</li>
+      </ul>
+      <a routerLink="/products" class="btn btn-dark">Explore Products</a>
+    </div>
+    <div class="teaser-visual reveal">
+      <img [src]="site.logo" [alt]="site.name + ' logo'" class="teaser-logo">
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-section">
+  <div class="container cta-inner reveal">
+    <h2>Ready to Transform Your Business?</h2>
+    <p>Talk to our ICT experts today and get a free consultation and quote.</p>
+    <div class="cta-actions">
+      <a routerLink="/contact" class="btn btn-primary">Get a Quote Now</a>
+      <a [href]="'https://wa.me/' + site.whatsapp" target="_blank" rel="noopener" class="btn btn-dark">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+      </a>
+    </div>
+  </div>
+</section>
